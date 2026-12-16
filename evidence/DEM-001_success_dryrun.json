@@ -1,0 +1,72 @@
+{
+  "request_id": "DEM-001",
+  "status": "success",
+  "record_status": "Ready for portfolio review",
+  "priority_index": 3,
+  "issue_url": "https://linear.app/mock/issue/MOCK-1",
+  "reasons": [],
+  "dry_run": true,
+  "finished_at": "2026-12-16T09:56:42+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1",
+  "llm_result": {
+    "standardised_title": "Checkout Conversion Improvement",
+    "problem_summary": "Customers abandon checkout because the payment process is slow. Improving checkout performance and adding a payment provider is proposed to address this issue.",
+    "benefit_summary": "The expected outcome is to increase checkout conversion and support additional payment methods, potentially enhancing customer satisfaction and sales.",
+    "classification_rationale": "The proposal directly aims to grow sales through improved checkout processes and additional payment options.",
+    "suggested_business_priority": "Commercial Uplift",
+    "suggested_impact_driver": "GMV aRet",
+    "suggested_impact_level": "High",
+    "evidence_used": [
+      "Customers abandon checkout because the payment process is slow.",
+      "Expected outcome is to increase checkout conversion and support additional payment methods.",
+      "GMV aRet annual M is 18."
+    ],
+    "missing_information": [
+      "PCII annual M.",
+      "B2B outbound volume M.",
+      "Business criticality.",
+      "Platform long-term impact."
+    ],
+    "assumptions": [
+      "Preliminary business estimate; subject to validation."
+    ]
+  },
+  "decision": {
+    "category": "Commercial Uplift",
+    "driver": "GMV aRet",
+    "level": "Medium"
+  },
+  "output_record": {
+    "request_id": "DEM-001",
+    "title": "[DEM-001] Checkout Conversion Improvement",
+    "status": "Ready for portfolio review",
+    "business_priority_category": "Commercial Uplift",
+    "impact_driver": "GMV aRet",
+    "impact_level": "Medium",
+    "priority_index": 3,
+    "index_is_preliminary": true,
+    "problem_summary": "Customers abandon checkout because the payment process is slow. Improving checkout performance and adding a payment provider is proposed to address this issue.",
+    "benefit_summary": "The expected outcome is to increase checkout conversion and support additional payment methods, potentially enhancing customer satisfaction and sales.",
+    "evidence_used": [
+      "Customers abandon checkout because the payment process is slow.",
+      "Expected outcome is to increase checkout conversion and support additional payment methods.",
+      "GMV aRet annual M is 18.",
+      "evidence.gmv_aret_annual_m = 18 EUR (millions) -> calculated impact level Medium"
+    ],
+    "missing_information": [
+      "PCII annual M.",
+      "B2B outbound volume M.",
+      "Business criticality.",
+      "Platform long-term impact."
+    ],
+    "assumptions": [
+      "Preliminary business estimate; subject to validation."
+    ],
+    "customer_domain": "B2C",
+    "effort_estimate": "M",
+    "confirmed_by": "portfolio manager (terminal)",
+    "confirmed_at": "2026-12-16T09:56:42+00:00",
+    "llm_level_mismatch": true
+  }
+}

@@ -1,0 +1,67 @@
+/Users/seema.homkar/portfolio-intake-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+{
+  "request_id": "PT-001",
+  "ai_result": {
+    "standardised_title": "Faster Checkout Project",
+    "problem_summary": "Customers abandon the checkout because it takes too many steps and form fields. This results in a loss of potential sales and decreased conversion rates.",
+    "benefit_summary": "Implementing a faster checkout process is expected to lead to fewer abandoned checkouts and higher conversion. This could directly enhance overall sales performance.",
+    "classification_rationale": "The project addresses a significant barrier in the customer journey and is expected to lead to a direct increase in sales.",
+    "suggested_business_priority": "Commercial Uplift",
+    "suggested_impact_driver": "GMV aRet",
+    "suggested_impact_level": "Very High",
+    "evidence_used": [
+      "Customers abandon the checkout because it takes too many steps and form fields.",
+      "Fewer abandoned checkouts and higher conversion expected."
+    ],
+    "missing_information": [
+      "PCII annual metrics",
+      "B2B outbound volume metrics",
+      "Business criticality assessment",
+      "Platform long-term impact assessment"
+    ],
+    "assumptions": []
+  }
+}
+{
+  "request_id": "PT-002",
+  "ai_result": {
+    "standardised_title": "Internal Wiki Cleanup Project",
+    "problem_summary": "Our internal wiki is messy and people cannot find things. This affects productivity and access to information.",
+    "benefit_summary": "A cleaner wiki will enhance user experience and improve information retrieval. This can lead to increased efficiency within teams.",
+    "classification_rationale": "The project primarily serves the needs of internal teams by improving information access.",
+    "suggested_business_priority": "Team Strategy",
+    "suggested_impact_driver": "Platform / Long-term Impact",
+    "suggested_impact_level": null,
+    "evidence_used": [],
+    "missing_information": [
+      "GMV aRet",
+      "PCII",
+      "B2B Outbound Volume",
+      "Business Criticality",
+      "Platform / Long-term Impact"
+    ],
+    "assumptions": []
+  }
+}
+{
+  "request_id": "PT-003",
+  "ai_result": {
+    "standardised_title": "Add New Column to Report",
+    "problem_summary": "The current report lacks important data that could enhance decision-making for B2B customers. This tweak aims to address that gap by adding a new column.",
+    "benefit_summary": "Adding a new column is expected to improve the utility of the report for users, potentially leading to better insights and decisions. This change could enhance customer satisfaction and engagement with our reporting tools.",
+    "classification_rationale": "The proposed change aims to directly improve reporting for B2B customers, aligning with strategic goals of enhancing B2B services.",
+    "suggested_business_priority": "B2B Strategy",
+    "suggested_impact_driver": "Business Criticality",
+    "suggested_impact_level": null,
+    "evidence_used": [],
+    "missing_information": [
+      "GMV aRet data",
+      "PCII data",
+      "B2B outbound volume",
+      "Business criticality assessment",
+      "Platform/long-term impact analysis"
+    ],
+    "assumptions": []
+  }
+}

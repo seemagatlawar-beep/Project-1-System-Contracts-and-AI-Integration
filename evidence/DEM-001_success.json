@@ -1,0 +1,72 @@
+{
+  "request_id": "DEM-001",
+  "status": "success",
+  "record_status": "Pending review",
+  "priority_index": null,
+  "issue_url": "https://linear.app/seemahomkar/issue/SEE-3/dem-001-checkout-conversion-improvement-initiative",
+  "reasons": [],
+  "dry_run": false,
+  "finished_at": "2026-12-16T09:57:15+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1",
+  "llm_result": {
+    "standardised_title": "Checkout Conversion Improvement Initiative",
+    "problem_summary": "Customers are abandoning the checkout due to a slow payment process. Improving checkout performance and adding a payment provider is proposed.",
+    "benefit_summary": "The expected outcome is an increase in checkout conversion rates and the ability to support additional payment methods, which could enhance customer satisfaction.",
+    "classification_rationale": "The project focuses on enhancing the customer payment experience, which is critical for driving sales.",
+    "suggested_business_priority": "Commercial Uplift",
+    "suggested_impact_driver": "GMV aRet",
+    "suggested_impact_level": null,
+    "evidence_used": [
+      "Customers abandon checkout because the payment process is slow.",
+      "Expected outcome is to increase checkout conversion.",
+      "GMV aRet annual estimate is 18 million EUR."
+    ],
+    "missing_information": [
+      "PCII annual metrics",
+      "B2B outbound volume metrics",
+      "Business criticality",
+      "Platform/long-term impact evaluation"
+    ],
+    "assumptions": [
+      "Preliminary business estimate; subject to validation."
+    ]
+  },
+  "decision": {
+    "category": "Group Strategy",
+    "driver": "B2B Outbound Volume",
+    "level": null
+  },
+  "output_record": {
+    "request_id": "DEM-001",
+    "title": "[DEM-001] Checkout Conversion Improvement Initiative",
+    "status": "Pending review",
+    "business_priority_category": "Group Strategy",
+    "impact_driver": "B2B Outbound Volume",
+    "impact_level": null,
+    "priority_index": null,
+    "index_is_preliminary": true,
+    "problem_summary": "Customers are abandoning the checkout due to a slow payment process. Improving checkout performance and adding a payment provider is proposed.",
+    "benefit_summary": "The expected outcome is an increase in checkout conversion rates and the ability to support additional payment methods, which could enhance customer satisfaction.",
+    "evidence_used": [
+      "Customers abandon checkout because the payment process is slow.",
+      "Expected outcome is to increase checkout conversion.",
+      "GMV aRet annual estimate is 18 million EUR."
+    ],
+    "missing_information": [
+      "PCII annual metrics",
+      "B2B outbound volume metrics",
+      "Business criticality",
+      "Platform/long-term impact evaluation",
+      "No amount given for B2B Outbound Volume (evidence.b2b_outbound_volume_m)"
+    ],
+    "assumptions": [
+      "Preliminary business estimate; subject to validation."
+    ],
+    "customer_domain": "B2C",
+    "effort_estimate": "M",
+    "confirmed_by": "portfolio manager (terminal)",
+    "confirmed_at": "2026-12-16T09:57:13+00:00",
+    "llm_level_mismatch": false
+  }
+}

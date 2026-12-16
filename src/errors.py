@@ -23,3 +23,19 @@ class DestinationError(IntegrationError):
 
 class RegistryError(IntegrationError):
     status = "registry_failed"
+
+
+class ConfigError(IntegrationError):
+    status = "config_error"
+
+
+class LLMCallError(IntegrationError):
+    status = "failed_retry_safe"
+
+
+class LLMOutputError(IntegrationError):
+    status = "rejected_llm"
+
+
+class OutputValidationError(IntegrationError):
+    status = "rejected_output"

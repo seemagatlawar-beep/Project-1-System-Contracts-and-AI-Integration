@@ -1,12 +1,23 @@
 {
-  "standardised_title": "Checkout conversion improvement",
-  "problem_summary": "Customers abandon checkout because the current payment process is slow.",
-  "benefit_summary": "Higher checkout conversion and support for additional payment methods.",
+  "standardised_title": "Checkout Conversion Improvement Initiative",
+  "problem_summary": "Customers are abandoning the checkout due to a slow payment process. Improving checkout performance and adding a payment provider is proposed.",
+  "benefit_summary": "The expected outcome is an increase in checkout conversion rates and the ability to support additional payment methods, which could enhance customer satisfaction.",
+  "classification_rationale": "The project focuses on enhancing the customer payment experience, which is critical for driving sales.",
   "suggested_business_priority": "Commercial Uplift",
   "suggested_impact_driver": "GMV aRet",
-  "suggested_impact_level": "Medium",
-  "classification_rationale": "The request targets conversion, which supports topline growth. The evidence is an annual GMV aRet estimate of 18M EUR.",
-  "evidence_used": ["evidence.gmv_aret_annual_m = 18 EUR"],
-  "missing_information": ["Validated conversion improvement target"],
-  "assumptions": ["The 18M estimate is preliminary, as stated by the requester"]
+  "suggested_impact_level": null,
+  "evidence_used": [
+    "Customers abandon checkout because the payment process is slow.",
+    "Expected outcome is to increase checkout conversion.",
+    "GMV aRet annual estimate is 18 million EUR."
+  ],
+  "missing_information": [
+    "PCII annual metrics",
+    "B2B outbound volume metrics",
+    "Business criticality",
+    "Platform/long-term impact evaluation"
+  ],
+  "assumptions": [
+    "Preliminary business estimate; subject to validation."
+  ]
 }
