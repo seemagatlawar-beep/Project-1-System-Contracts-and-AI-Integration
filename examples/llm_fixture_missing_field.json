@@ -1,0 +1,13 @@
+{
+  "standardised_title": "Shorten the checkout flow",
+  "problem_summary": "Customers abandon the checkout because it takes too many steps.",
+  "suggested_business_priority": "Commercial Uplift",
+  "suggested_impact_driver": "GMV aRet",
+  "suggested_impact_level": "Medium",
+  "classification_rationale": "Directly affects sales conversion; an annual GMV figure is given.",
+  "evidence_used": [
+    "evidence.gmv_aret_annual_m = 18 EUR"
+  ],
+  "missing_information": [],
+  "assumptions": []
+}

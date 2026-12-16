@@ -1,0 +1,19 @@
+{
+  "request_id": "DEM-PENDING",
+  "requester": "Head of Payments",
+  "submitted_at": "2026-12-14T09:00:00Z",
+  "project_name": "Checkout Conversion Improvement",
+  "description": "Customers abandon checkout because the payment process is slow. The proposal is to improve checkout performance and add a payment provider.",
+  "expected_outcome": "Increase checkout conversion and support additional payment methods.",
+  "customer_domain": "B2C",
+  "affected_area": "Payments",
+  "stakeholder_category": "Commercial Uplift",
+  "stakeholder_impact_driver": "GMV aRet",
+  "effort_estimate": "M",
+  "evidence": {
+    "gmv_aret_annual_m": null,
+    "pcii_annual_m": null,
+    "b2b_outbound_volume_m": null,
+    "currency": null
+  }
+}

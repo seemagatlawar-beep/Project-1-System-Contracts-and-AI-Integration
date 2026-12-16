@@ -1,0 +1,15 @@
+{
+  "request_id": "FAIL-LLM-NOT-JSON",
+  "status": "rejected_llm",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": null,
+  "reasons": [
+    "LLM output rejected after one retry",
+    "the response could not be parsed as JSON"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T11:24:04+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

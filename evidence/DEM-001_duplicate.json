@@ -1,0 +1,14 @@
+{
+  "request_id": "DEM-001",
+  "status": "duplicate",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": "https://linear.app/seemahomkar/issue/SEE-3/dem-001-checkout-conversion-improvement-initiative",
+  "reasons": [
+    "already processed as SEE-3"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T11:26:39+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

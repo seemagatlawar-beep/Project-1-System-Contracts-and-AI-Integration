@@ -1,0 +1,9 @@
+/Users/seema.homkar/portfolio-intake-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+2026-12-16 12:23:09,259 WARNING request FAIL-MISSING-FIELD: rejected_input
+2026-12-16 12:23:09,260 INFO request FAIL-MISSING-FIELD: finished with status rejected_input
+
+REJECTED_INPUT  FAIL-MISSING-FIELD
+    - Input rejected: 1 problem(s)
+    - missing required field: description
+    What this means: The request breaks the input contract. Fix the data and submit it again. Nothing was sent to the AI or to Linear.

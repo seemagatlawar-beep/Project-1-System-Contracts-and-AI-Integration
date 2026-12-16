@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from src import linear_client, processed_store, registry, tally_source
+from src.logging_setup import setup_logging
 from src.errors import IntegrationError, SourceError
 from src.input_validation import validate_input
 from src.llm_transform import PROMPT_VERSION, get_model, transform_request
@@ -277,16 +278,34 @@ def run_pipeline(record, framework, llm_call=None, confirm=None, dry_run=False,
 
 # ---------- command line ----------
 
+HINTS = {
+    "rejected_input": "The request breaks the input contract. Fix the data and submit it again. Nothing was sent to the AI or to Linear.",
+    "duplicate": "This request was already processed, so no new issue was created.",
+    "rejected_llm": "The AI answer broke the output contract even after one retry. Nothing was created in Linear.",
+    "rejected_output": "The final record failed validation, so nothing was created in Linear.",
+    "failed_retry_safe": "A system was unreachable or refused the call. Nothing was saved, so it is safe to run the same request again.",
+    "needs_manual_check": "The Linear issue exists but local saving failed. Check Linear for this request ID before running again.",
+    "registry_failed": "A local file could not be read or written. Fix it before running again.",
+    "config_error": "The framework configuration is invalid. Fix config/framework.json.",
+    "source_failed": "The input could not be loaded. Check the file or the Tally connection.",
+    "failed": "The run stopped before it could finish. See the reasons above.",
+}
+
+
 def print_result(result):
     rid = result["request_id"] or "(no request id)"
     if result["status"] == "success":
         tag = "DRY RUN" if result["dry_run"] else "OK"
         index = result["priority_index"] if result["priority_index"] is not None else "pending"
         print(f"{tag}  {rid}  {result['record_status']}  index {index}  {result['issue_url']}")
-    else:
-        print(f"{result['status'].upper()}  {rid}")
-        for reason in result["reasons"]:
-            print(f"    - {reason}")
+        return
+    print(f"{result['status'].upper()}  {rid}")
+    for reason in result["reasons"]:
+        print(f"    - {reason}")
+    hint = HINTS.get(result["status"])
+    if hint:
+        print(f"    What this means: {hint}")
+
 
 
 def fixture_llm(path):
@@ -316,7 +335,7 @@ def main(argv=None):
                         help="use a stored LLM answer instead of calling OpenAI")
     args = parser.parse_args(argv)
 
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    setup_logging()
     try:
         framework = load_framework()
         records = load_inputs(args)

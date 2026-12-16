@@ -1,0 +1,15 @@
+{
+  "request_id": "FAIL-MISSING-FIELD",
+  "status": "rejected_input",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": null,
+  "reasons": [
+    "Input rejected: 1 problem(s)",
+    "missing required field: description"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T11:23:09+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

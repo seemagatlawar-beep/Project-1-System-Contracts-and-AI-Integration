@@ -101,3 +101,14 @@ def test_all_problems_are_reported_together(valid):
     del valid["requester"]
     valid["description"] = "short"
     assert len(reasons(valid)) >= 2
+
+@pytest.mark.parametrize("effort", ["XS", "S", "M", "L", "XL", "U"])
+def test_every_effort_value_is_accepted(valid, effort):
+    valid["effort_estimate"] = effort
+    assert validate_input(valid)["effort_estimate"] == effort
+
+
+@pytest.mark.parametrize("domain", ["B2B", "B2C", "Both"])
+def test_every_customer_domain_is_accepted(valid, domain):
+    valid["customer_domain"] = domain
+    assert validate_input(valid)["customer_domain"] == domain

@@ -1,0 +1,15 @@
+{
+  "request_id": "FAIL-INVALID-TYPE",
+  "status": "rejected_input",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": null,
+  "reasons": [
+    "Input rejected: 1 problem(s)",
+    "evidence.gmv_aret_annual_m must be a number or null"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T11:23:44+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

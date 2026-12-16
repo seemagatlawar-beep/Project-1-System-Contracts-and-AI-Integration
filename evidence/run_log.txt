@@ -1,0 +1,23 @@
+2026-12-16 12:23:09,259 WARNING request FAIL-MISSING-FIELD: rejected_input
+2026-12-16 12:23:09,260 INFO request FAIL-MISSING-FIELD: finished with status rejected_input
+2026-12-16 12:23:44,900 WARNING request FAIL-INVALID-TYPE: rejected_input
+2026-12-16 12:23:44,901 INFO request FAIL-INVALID-TYPE: finished with status rejected_input
+2026-12-16 12:24:04,589 INFO request FAIL-LLM-NOT-JSON: input valid
+2026-12-16 12:24:04,589 WARNING request FAIL-LLM-NOT-JSON: rejected_llm
+2026-12-16 12:24:04,590 INFO request FAIL-LLM-NOT-JSON: finished with status rejected_llm
+2026-12-16 12:24:56,111 INFO request FAIL-LLM-MISSING-FIELD: input valid
+2026-12-16 12:24:56,112 WARNING request FAIL-LLM-MISSING-FIELD: rejected_llm
+2026-12-16 12:24:56,112 INFO request FAIL-LLM-MISSING-FIELD: finished with status rejected_llm
+2026-12-16 12:25:17,663 INFO request FAIL-OPENAI: input valid
+2026-12-16 12:25:47,679 WARNING request FAIL-OPENAI: failed_retry_safe
+2026-12-16 12:25:47,683 INFO request FAIL-OPENAI: finished with status failed_retry_safe
+2026-12-16 12:26:39,308 INFO request DEM-001: input valid
+2026-12-16 12:26:39,309 INFO request DEM-001: finished with status duplicate
+2026-12-16 12:26:49,354 INFO request DEM-PENDING: input valid
+2026-12-16 12:26:49,361 WARNING request DEM-PENDING: failed_retry_safe
+2026-12-16 12:26:49,361 INFO request DEM-PENDING: finished with status failed_retry_safe
+2026-12-16 13:13:58,751 INFO request DEM-001: input valid
+2026-12-16 13:13:58,751 INFO request DEM-001: AI output valid (prompt v1)
+2026-12-16 13:14:03,137 INFO request DEM-001: output record valid (Ready for portfolio review)
+2026-12-16 13:14:03,138 INFO request DEM-001: Linear issue MOCK-1
+2026-12-16 13:14:03,141 INFO request DEM-001: finished with status success
