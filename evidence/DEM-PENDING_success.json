@@ -1,0 +1,64 @@
+{
+  "request_id": "DEM-PENDING",
+  "status": "success",
+  "record_status": "Pending review",
+  "priority_index": null,
+  "issue_url": "https://linear.app/seemahomkar/issue/SEE-4/dem-pending-checkout-conversion-improvement-project",
+  "reasons": [],
+  "dry_run": false,
+  "finished_at": "2026-12-16T12:25:04+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1",
+  "llm_result": {
+    "standardised_title": "Checkout Conversion Improvement Project",
+    "problem_summary": "Customers abandon checkout because the payment process is slow. Improving checkout performance is necessary.",
+    "benefit_summary": "The project aims to increase checkout conversion and support additional payment methods, enhancing the customer experience.",
+    "classification_rationale": "The project targets improving conversion rates directly, which aligns with growing sales.",
+    "suggested_business_priority": "Commercial Uplift",
+    "suggested_impact_driver": "GMV aRet",
+    "suggested_impact_level": null,
+    "evidence_used": [],
+    "missing_information": [
+      "GMV aRet annual metrics",
+      "PCII annual metrics",
+      "B2B outbound volume metrics",
+      "Currency details",
+      "Business criticality assessment",
+      "Platform/long-term impact metrics"
+    ],
+    "assumptions": []
+  },
+  "decision": {
+    "category": "Commercial Uplift",
+    "driver": "GMV aRet",
+    "level": null
+  },
+  "output_record": {
+    "request_id": "DEM-PENDING",
+    "title": "[DEM-PENDING] Checkout Conversion Improvement Project",
+    "status": "Pending review",
+    "business_priority_category": "Commercial Uplift",
+    "impact_driver": "GMV aRet",
+    "impact_level": null,
+    "priority_index": null,
+    "index_is_preliminary": true,
+    "problem_summary": "Customers abandon checkout because the payment process is slow. Improving checkout performance is necessary.",
+    "benefit_summary": "The project aims to increase checkout conversion and support additional payment methods, enhancing the customer experience.",
+    "evidence_used": [],
+    "missing_information": [
+      "GMV aRet annual metrics",
+      "PCII annual metrics",
+      "B2B outbound volume metrics",
+      "Currency details",
+      "Business criticality assessment",
+      "Platform/long-term impact metrics",
+      "No amount given for GMV aRet (evidence.gmv_aret_annual_m)"
+    ],
+    "assumptions": [],
+    "customer_domain": "B2C",
+    "effort_estimate": "M",
+    "confirmed_by": "portfolio manager (terminal)",
+    "confirmed_at": "2026-12-16T12:25:03+00:00",
+    "llm_level_mismatch": false
+  }
+}

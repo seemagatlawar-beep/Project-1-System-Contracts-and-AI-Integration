@@ -5,10 +5,11 @@
   "priority_index": null,
   "issue_url": null,
   "reasons": [
-    "OpenAI request failed: ConnectionError"
+    "OpenAI returned HTTP 401",
+    "invalid_api_key"
   ],
   "dry_run": false,
-  "finished_at": "2026-12-16T11:25:47+00:00",
+  "finished_at": "2026-12-16T12:26:12+00:00",
   "model": "gpt-4o-mini",
   "prompt_version": "v1"
 }

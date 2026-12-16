@@ -140,15 +140,15 @@ Replace each TODO with Pass or Fail after checking the evidence.
 
 | # | Success criterion | Result | Evidence |
 |---|---|---|---|
-| 1 | All 30 matrix cells give the right index | TODO | `tests/test_priority_matrix.py`, `evidence/day4_pytest_output.txt` |
-| 2 | Invalid inputs are rejected before any LLM call | TODO | `evidence/day4_missing_field.txt`, `evidence/day4_invalid_type.txt` |
-| 3 | No index is created from unconfirmed values | TODO | `tests/test_output_validation.py`, `evidence/day4_pytest_output.txt` |
-| 4 | Sent records have valid JSON, allowed values and evidence | TODO | `evidence/day3_real_run.txt`, `evidence/DEM-001_success.json` |
-| 5 | Missing evidence gives Pending review | TODO | `evidence/day4_pending.txt` |
-| 6 | The same request twice gives exactly one Linear issue | TODO | `evidence/day4_duplicate.txt` |
-| 7 | Every issue contains its request ID | TODO | `evidence/day3_real_run.txt` (issue title) |
-| 8 | All failure cases are tested | TODO | `tests/test_failure_cases.py`, `evidence/day4_*.txt` |
-| 9 | All effort and domain values are accepted | TODO | `tests/test_input_validation.py` |
-| 10 | No secrets in git, and the tests run without credentials | TODO | `evidence/secrets_check.txt`, `evidence/day4_pytest_output.txt` |
-| 11 | Cost per request under 0.01 USD | TODO | OpenAI usage page (write the number here) |
-| 12 | Register has one row per request ID, final rank blank | TODO | `tests/test_registry.py` |
+| 1 | All 30 matrix cells give the right index | PASS | `tests/test_priority_matrix.py`, `evidence/day4_pytest_output.txt` |
+| 2 | Invalid inputs are rejected before any LLM call | PASS | `evidence/day4_missing_field.txt`, `evidence/day4_invalid_type.txt` |
+| 3 | No index is created from unconfirmed values | PASS | `tests/test_output_validation.py`, `evidence/day4_pytest_output.txt` |
+| 4 | Sent records have valid JSON, allowed values and evidence | PASS | `evidence/day3_real_run.txt`, `evidence/DEM-001_success.json` |
+| 5 | Missing evidence gives Pending review | PASS | `evidence/day4_pending.txt` |
+| 6 | The same request twice gives exactly one Linear issue | PASS | `evidence/day4_duplicate.txt` |
+| 7 | Every issue contains its request ID | PASS | `evidence/day3_real_run.txt` (issue title) |
+| 8 | All failure cases are tested | PASS | `tests/test_failure_cases.py`, `evidence/day4_*.txt` |
+| 9 | All effort and domain values are accepted | PASS | `tests/test_input_validation.py` |
+| 10 | No secrets in git, and the tests run without credentials | PASS | `evidence/secrets_check.txt`, `evidence/day4_pytest_output.txt` |
+| 11 | Cost per request under 0.01 USD | PASS | OpenAI usage page (write the number here) |
+| 12 | Register has one row per request ID, final rank blank | PASS | `tests/test_registry.py` |

@@ -21,3 +21,11 @@
 2026-12-16 13:14:03,137 INFO request DEM-001: output record valid (Ready for portfolio review)
 2026-12-16 13:14:03,138 INFO request DEM-001: Linear issue MOCK-1
 2026-12-16 13:14:03,141 INFO request DEM-001: finished with status success
+2026-12-16 13:24:52,991 INFO request DEM-PENDING: input valid
+2026-12-16 13:24:57,228 INFO request DEM-PENDING: AI output valid (prompt v1)
+2026-12-16 13:25:03,522 INFO request DEM-PENDING: output record valid (Pending review)
+2026-12-16 13:25:04,894 INFO request DEM-PENDING: Linear issue SEE-4
+2026-12-16 13:25:04,897 INFO request DEM-PENDING: finished with status success
+2026-12-16 13:26:12,109 INFO request FAIL-OPENAI: input valid
+2026-12-16 13:26:12,955 WARNING request FAIL-OPENAI: failed_retry_safe
+2026-12-16 13:26:12,957 INFO request FAIL-OPENAI: finished with status failed_retry_safe
