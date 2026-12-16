@@ -1,0 +1,2 @@
+Register output/demo_register.csv: 8 row(s) written, 0 skipped as duplicates
+View written to output/demo_view.html (8 row(s))

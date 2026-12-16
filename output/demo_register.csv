@@ -1,0 +1,9 @@
+request_id,project_name,business_priority_category,impact_driver,impact_level,priority_index,customer_domain,effort_estimate,status,linear_issue_url,final_rank,recorded_at
+DEM-001,Checkout speed-up,Commercial Uplift,GMV aRet,Very High,1,B2C,S,Ready for portfolio review,https://linear.app/example/issue/EX-1,,2026-12-15T10:35:49+00:00
+DEM-002,Group-wide returns portal,Group Strategy,GMV aRet,Very High,2,Both,XL,Ready for portfolio review,https://linear.app/example/issue/EX-2,,2026-12-15T10:35:49+00:00
+DEM-003,Smarter size advice,Commercial Uplift,PCII,Medium,3,B2C,M,Ready for portfolio review,https://linear.app/example/issue/EX-3,,2026-12-15T10:35:49+00:00
+DEM-004,Warehouse slotting upgrade,Logistics Strategy,PCII,High,3,B2B,L,Ready for portfolio review,https://linear.app/example/issue/EX-4,,2026-12-15T10:35:49+00:00
+DEM-005,Partner invoice automation,B2B Strategy,B2B Outbound Volume,High,4,B2B,XS,Ready for portfolio review,https://linear.app/example/issue/EX-5,,2026-12-15T10:35:49+00:00
+DEM-006,Fulfilment label refresh,Team Strategy,PCII,Medium,5,B2B,S,Ready for portfolio review,https://linear.app/example/issue/EX-6,,2026-12-15T10:35:49+00:00
+DEM-007,Order cost dashboard tidy-up,Order Economics,PCII,Low,7,B2C,M,Ready for portfolio review,https://linear.app/example/issue/EX-7,,2026-12-15T10:35:49+00:00
+DEM-008,Platform audit trail,Group Strategy,Platform / Long-term Impact,,,Both,U,Pending review,,,2026-12-15T10:35:49+00:00

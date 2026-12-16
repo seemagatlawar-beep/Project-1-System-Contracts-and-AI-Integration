@@ -1,0 +1,11 @@
+/Users/seema.homkar/portfolio-intake-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Validating examples/input_invalid.json
+  DEM-002: REJECTED_INPUT
+      - missing required field: requester
+      - missing required field: submitted_at
+      - missing required field: expected_outcome
+      - missing required field: evidence
+      - description must be text
+      - customer_domain must be one of B2B, B2C, Both
+      - effort_estimate must be one of XS, S, M, L, XL, U

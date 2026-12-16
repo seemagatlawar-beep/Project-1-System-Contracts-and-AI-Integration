@@ -1,0 +1,12 @@
+{
+  "source_request_id": "DEM-001",
+  "title": "Checkout Conversion Improvement",
+  "business_priority_category": "Commercial Uplift",
+  "impact_driver": "GMV aRet",
+  "impact_level": "Medium",
+  "preliminary_priority_index": 3,
+  "effort_estimate": "M",
+  "customer_domain": "B2C",
+  "assessment_status": "Ready for portfolio review",
+  "missing_information": ["Validated conversion improvement target"]
+}

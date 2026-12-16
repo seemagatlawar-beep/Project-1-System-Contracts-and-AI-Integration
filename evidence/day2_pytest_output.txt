@@ -1,0 +1,75 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/seema.homkar/portfolio-intake-triage/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/seema.homkar/portfolio-intake-triage
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 59 items
+
+tests/test_comparison_view.py::test_sorted_lowest_index_first_and_pending_last PASSED [  1%]
+tests/test_comparison_view.py::test_tags[Very High-S-Quick win] PASSED   [  3%]
+tests/test_comparison_view.py::test_tags[High-XS-Quick win] PASSED       [  5%]
+tests/test_comparison_view.py::test_tags[Very High-XL-Strategic bet] PASSED [  6%]
+tests/test_comparison_view.py::test_tags[High-L-Strategic bet] PASSED    [  8%]
+tests/test_comparison_view.py::test_tags[Medium-S-] PASSED               [ 10%]
+tests/test_comparison_view.py::test_tags[High-M-] PASSED                 [ 11%]
+tests/test_comparison_view.py::test_tags[High-U-Needs refinement] PASSED [ 13%]
+tests/test_comparison_view.py::test_html_escapes_untrusted_text PASSED   [ 15%]
+tests/test_comparison_view.py::test_only_https_links_are_rendered PASSED [ 16%]
+tests/test_comparison_view.py::test_empty_register_renders PASSED        [ 18%]
+tests/test_comparison_view.py::test_write_view_from_register PASSED      [ 20%]
+tests/test_input_validation.py::test_valid_example_passes PASSED         [ 22%]
+tests/test_input_validation.py::test_invalid_example_is_rejected PASSED  [ 23%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[request_id] PASSED [ 25%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[requester] PASSED [ 27%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[submitted_at] PASSED [ 28%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[project_name] PASSED [ 30%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[description] PASSED [ 32%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[expected_outcome] PASSED [ 33%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[customer_domain] PASSED [ 35%]
+tests/test_input_validation.py::test_missing_required_field_is_rejected[evidence] PASSED [ 37%]
+tests/test_input_validation.py::test_wrong_type_is_rejected PASSED       [ 38%]
+tests/test_input_validation.py::test_boolean_is_not_a_number PASSED      [ 40%]
+tests/test_input_validation.py::test_negative_amount_is_rejected PASSED  [ 42%]
+tests/test_input_validation.py::test_amount_without_currency_is_rejected PASSED [ 44%]
+tests/test_input_validation.py::test_short_description_is_rejected PASSED [ 45%]
+tests/test_input_validation.py::test_unknown_customer_domain_is_rejected PASSED [ 47%]
+tests/test_input_validation.py::test_blank_effort_becomes_u PASSED       [ 49%]
+tests/test_input_validation.py::test_effort_is_normalised PASSED         [ 50%]
+tests/test_input_validation.py::test_all_null_evidence_is_accepted_and_stays_null PASSED [ 52%]
+tests/test_input_validation.py::test_unknown_fields_are_dropped PASSED   [ 54%]
+tests/test_input_validation.py::test_non_object_input_is_rejected PASSED [ 55%]
+tests/test_input_validation.py::test_all_problems_are_reported_together PASSED [ 57%]
+tests/test_linear_client.py::test_create_issue_success_and_request_shape PASSED [ 59%]
+tests/test_linear_client.py::test_http_error_raises PASSED               [ 61%]
+tests/test_linear_client.py::test_graphql_errors_with_http_200_raise PASSED [ 62%]
+tests/test_linear_client.py::test_success_false_with_http_200_raises PASSED [ 64%]
+tests/test_linear_client.py::test_network_timeout_raises PASSED          [ 66%]
+tests/test_linear_client.py::test_invalid_json_response_raises PASSED    [ 67%]
+tests/test_linear_client.py::test_missing_api_key_raises PASSED          [ 69%]
+tests/test_linear_client.py::test_missing_team_id_raises PASSED          [ 71%]
+tests/test_linear_client.py::test_dry_run_makes_no_network_call PASSED   [ 72%]
+tests/test_registry.py::test_creates_file_with_header_and_row PASSED     [ 74%]
+tests/test_registry.py::test_same_request_id_is_written_only_once PASSED [ 76%]
+tests/test_registry.py::test_final_rank_is_always_blank PASSED           [ 77%]
+tests/test_registry.py::test_formulas_are_neutralised PASSED             [ 79%]
+tests/test_registry.py::test_missing_request_id_raises PASSED            [ 81%]
+tests/test_registry.py::test_non_object_row_raises PASSED                [ 83%]
+tests/test_registry.py::test_unknown_columns_are_dropped PASSED          [ 84%]
+tests/test_registry.py::test_pending_row_has_blank_index PASSED          [ 86%]
+tests/test_registry.py::test_recorded_at_is_filled PASSED                [ 88%]
+tests/test_tally_source.py::test_mapped_submission_is_valid PASSED       [ 89%]
+tests/test_tally_source.py::test_missing_required_answer_is_rejected_after_mapping PASSED [ 91%]
+tests/test_tally_source.py::test_non_numeric_amount_is_rejected_after_mapping PASSED [ 93%]
+tests/test_tally_source.py::test_missing_env_raises_source_error PASSED  [ 94%]
+tests/test_tally_source.py::test_fetch_success PASSED                    [ 96%]
+tests/test_tally_source.py::test_fetch_http_error_raises_source_error PASSED [ 98%]
+tests/test_tally_source.py::test_fetch_timeout_raises_source_error PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.9/site-packages/urllib3/__init__.py:35
+  /Users/seema.homkar/portfolio-intake-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 59 passed, 1 warning in 0.14s =========================

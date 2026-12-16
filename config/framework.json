@@ -1,0 +1,25 @@
+{
+  "amounts_unit": "millions of the currency given in the request",
+  "business_priority_levels": {
+    "Commercial Uplift": 1,
+    "Group Strategy": 2,
+    "Logistics Strategy": 2,
+    "B2B Strategy": 3,
+    "Team Strategy": 3,
+    "Order Economics": 4
+  },
+  "impact_levels": {"Very High": 1, "High": 2, "Medium": 3, "Low": 4, "Very Low": 5},
+  "quantitative_thresholds_m": {
+    "GMV aRet": [50, 25, 10, 1],
+    "PCII": [10, 5, 1, 0.1],
+    "B2B Outbound Volume": [10, 5, 1, 0.1]
+  },
+  "matrix": {
+    "Commercial Uplift":      [1, 2, 3, 4, 5],
+    "Group Strategy": [2, 3, 4, 5, 6],
+    "Logistics Strategy":     [2, 3, 4, 5, 6],
+    "B2B Strategy":           [3, 4, 5, 6, 7],
+    "Team Strategy":           [3, 4, 5, 6, 7],
+    "Order Economics":        [4, 5, 6, 7, 8]
+  }
+}
