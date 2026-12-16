@@ -1,3 +1,5 @@
 request_id,project_name,business_priority_category,impact_driver,impact_level,priority_index,customer_domain,effort_estimate,status,linear_issue_url,final_rank,recorded_at
 DEM-001,Checkout Conversion Improvement,Group Strategy,B2B Outbound Volume,,,B2C,M,Pending review,https://linear.app/seemahomkar/issue/SEE-3/dem-001-checkout-conversion-improvement-initiative,,2026-12-16T09:57:15+00:00
 DEM-PENDING,Checkout Conversion Improvement,Commercial Uplift,GMV aRet,,,B2C,M,Pending review,https://linear.app/seemahomkar/issue/SEE-4/dem-pending-checkout-conversion-improvement-project,,2026-12-16T12:25:04+00:00
+1W1XVkQ,Limited Risk Distributor,Group Strategy,GMV aRet,High,3,Both,L,Ready for portfolio review,https://linear.app/seemahomkar/issue/SEE-5/1w1xvkq-cross-system-solution-for-merchant-compliance,,2026-12-16T14:49:35+00:00
+zEajOb8,Faster Checkout Payments,Commercial Uplift,GMV aRet,High,2,B2C,M,Ready for portfolio review,https://linear.app/seemahomkar/issue/SEE-6/zeajob8-faster-checkout-payments,,2026-12-16T15:38:43+00:00

@@ -29,3 +29,30 @@
 2026-12-16 13:26:12,109 INFO request FAIL-OPENAI: input valid
 2026-12-16 13:26:12,955 WARNING request FAIL-OPENAI: failed_retry_safe
 2026-12-16 13:26:12,957 INFO request FAIL-OPENAI: finished with status failed_retry_safe
+2026-12-16 15:36:18,976 WARNING request 1W1XVkQ: rejected_input
+2026-12-16 15:36:18,977 INFO request 1W1XVkQ: finished with status rejected_input
+2026-12-16 15:48:56,202 INFO request 1W1XVkQ: input valid
+2026-12-16 15:49:00,968 INFO request 1W1XVkQ: AI output valid (prompt v1)
+2026-12-16 15:49:33,408 INFO request 1W1XVkQ: output record valid (Ready for portfolio review)
+2026-12-16 15:49:35,210 INFO request 1W1XVkQ: Linear issue SEE-5
+2026-12-16 15:49:35,219 INFO request 1W1XVkQ: finished with status success
+2026-12-16 15:52:56,211 INFO request 1W1XVkQ: input valid
+2026-12-16 15:52:56,212 INFO request 1W1XVkQ: finished with status duplicate
+2026-12-16 16:28:10,662 INFO request FAIL-DESTINATION: input valid
+2026-12-16 16:28:15,632 INFO request FAIL-DESTINATION: AI output valid (prompt v1)
+2026-12-16 16:28:18,784 INFO request FAIL-DESTINATION: output record valid (Ready for portfolio review)
+2026-12-16 16:28:20,450 WARNING request FAIL-DESTINATION: failed_retry_safe
+2026-12-16 16:28:20,454 INFO request FAIL-DESTINATION: finished with status failed_retry_safe
+2026-12-16 16:34:50,884 WARNING request xVergQy: rejected_input
+2026-12-16 16:34:50,887 INFO request xVergQy: finished with status rejected_input
+2026-12-16 16:34:50,887 INFO request 1W1XVkQ: input valid
+2026-12-16 16:34:50,890 INFO request 1W1XVkQ: finished with status duplicate
+2026-12-16 16:38:33,698 INFO request zEajOb8: input valid
+2026-12-16 16:38:37,650 INFO request zEajOb8: AI output valid (prompt v1)
+2026-12-16 16:38:43,185 INFO request zEajOb8: output record valid (Ready for portfolio review)
+2026-12-16 16:38:43,792 INFO request zEajOb8: Linear issue SEE-6
+2026-12-16 16:38:43,798 INFO request zEajOb8: finished with status success
+2026-12-16 16:38:43,799 WARNING request xVergQy: rejected_input
+2026-12-16 16:38:43,800 INFO request xVergQy: finished with status rejected_input
+2026-12-16 16:38:43,800 INFO request 1W1XVkQ: input valid
+2026-12-16 16:38:43,802 INFO request 1W1XVkQ: finished with status duplicate

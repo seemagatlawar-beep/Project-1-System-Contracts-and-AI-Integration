@@ -1,5 +1,5 @@
 ============================= test session starts ==============================
-platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/seema.homkar/portfolio-intake-triage/.venv/bin/python
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/seema.homkar/portfolio-intake-triage/.venv/bin/python
 cachedir: .pytest_cache
 rootdir: /Users/seema.homkar/portfolio-intake-triage
 configfile: pytest.ini
@@ -203,10 +203,4 @@ tests/test_tally_source.py::test_fetch_success PASSED                    [ 98%]
 tests/test_tally_source.py::test_fetch_http_error_raises_source_error PASSED [ 99%]
 tests/test_tally_source.py::test_fetch_timeout_raises_source_error PASSED [100%]
 
-=============================== warnings summary ===============================
-.venv/lib/python3.9/site-packages/urllib3/__init__.py:35
-  /Users/seema.homkar/portfolio-intake-triage/.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
-    warnings.warn(
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 196 passed, 1 warning in 0.16s ========================
+============================= 196 passed in 0.13s ==============================

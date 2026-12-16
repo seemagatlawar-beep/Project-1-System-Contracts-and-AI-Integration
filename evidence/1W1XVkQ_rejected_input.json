@@ -1,0 +1,19 @@
+{
+  "request_id": "1W1XVkQ",
+  "status": "rejected_input",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": null,
+  "reasons": [
+    "Input rejected: 5 problem(s)",
+    "missing required field: requester",
+    "missing required field: project_name",
+    "missing required field: description",
+    "missing required field: expected_outcome",
+    "missing required field: customer_domain"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T14:36:18+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

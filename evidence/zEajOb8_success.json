@@ -1,0 +1,58 @@
+{
+  "request_id": "zEajOb8",
+  "status": "success",
+  "record_status": "Ready for portfolio review",
+  "priority_index": 2,
+  "issue_url": "https://linear.app/seemahomkar/issue/SEE-6/zeajob8-faster-checkout-payments",
+  "reasons": [],
+  "dry_run": false,
+  "finished_at": "2026-12-16T15:38:43+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1",
+  "llm_result": {
+    "standardised_title": "Faster Checkout Payments",
+    "problem_summary": "Payments are slow at checkout, leading to customer basket abandonment. This is a critical issue affecting sales.",
+    "benefit_summary": "A faster checkout process is expected to increase the overall checkout conversion rate. This improvement could significantly enhance customer satisfaction and retention.",
+    "classification_rationale": "The project addresses a significant barrier to sales conversion, directly linked to customer experience.",
+    "suggested_business_priority": "Commercial Uplift",
+    "suggested_impact_driver": "GMV aRet",
+    "suggested_impact_level": "High",
+    "evidence_used": [
+      "Payments are slow at checkout and customers abandon their baskets",
+      "Higher checkout conversion",
+      "GMV aRet annual forecast of 30 million EUR"
+    ],
+    "missing_information": [],
+    "assumptions": []
+  },
+  "decision": {
+    "category": "Commercial Uplift",
+    "driver": "GMV aRet",
+    "level": "High"
+  },
+  "output_record": {
+    "request_id": "zEajOb8",
+    "title": "[zEajOb8] Faster Checkout Payments",
+    "status": "Ready for portfolio review",
+    "business_priority_category": "Commercial Uplift",
+    "impact_driver": "GMV aRet",
+    "impact_level": "High",
+    "priority_index": 2,
+    "index_is_preliminary": true,
+    "problem_summary": "Payments are slow at checkout, leading to customer basket abandonment. This is a critical issue affecting sales.",
+    "benefit_summary": "A faster checkout process is expected to increase the overall checkout conversion rate. This improvement could significantly enhance customer satisfaction and retention.",
+    "evidence_used": [
+      "Payments are slow at checkout and customers abandon their baskets",
+      "Higher checkout conversion",
+      "GMV aRet annual forecast of 30 million EUR",
+      "evidence.gmv_aret_annual_m = 30 EUR (millions) -> calculated impact level High"
+    ],
+    "missing_information": [],
+    "assumptions": [],
+    "customer_domain": "B2C",
+    "effort_estimate": "M",
+    "confirmed_by": "portfolio manager (terminal)",
+    "confirmed_at": "2026-12-16T15:38:43+00:00",
+    "llm_level_mismatch": false
+  }
+}

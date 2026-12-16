@@ -1,0 +1,15 @@
+{
+  "request_id": "xVergQy",
+  "status": "rejected_input",
+  "record_status": null,
+  "priority_index": null,
+  "issue_url": null,
+  "reasons": [
+    "Input rejected: 1 problem(s)",
+    "description length must be 30 to 3000 characters"
+  ],
+  "dry_run": false,
+  "finished_at": "2026-12-16T15:38:43+00:00",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1"
+}

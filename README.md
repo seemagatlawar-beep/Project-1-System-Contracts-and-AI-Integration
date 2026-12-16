@@ -1,6 +1,7 @@
 # AI-Powered Portfolio Intake & Demand Triage
 
 ## Try it in 30 seconds (no keys needed)
+# Requires Python 3.11 or 3.12
 
     python3 -m venv .venv && source .venv/bin/activate
     pip install -r requirements.txt
@@ -58,7 +59,7 @@ Trust boundaries: 1 Tally to Python, 2 Python to OpenAI, 3 OpenAI to Python,
 | Failure handling | 10 of 10 failure cases in contracts.md have a test |
 | Effort and domain | All 6 effort values and all 3 domain values accepted and recorded |
 | Security | 0 secrets in git history; unit tests run without credentials |
-| Cost | Under 0.01 USD LLM cost per request (measured from the OpenAI usage page) |
+| Cost | Under 0.01 USD per request (the usage page showed about 0 USD for the demo runs with gpt-4o-mini) |
 | Register | Exactly one row per request ID, final rank always blank, view sorted lowest index first with pending last (tested) |
 
 ## Scope limits
@@ -81,7 +82,7 @@ effort formula, dashboard, agents, MCP, RAG, extra systems before Linear works.
 | Final priority | Always a human decision |
 
 ## Setup
-Requires Python 3.9+. Dependencies are listed in `requirements.txt`.
+Requires Python 3.12 (3.11 also works). Dependencies are pinned in `requirements.txt`.
 
     python3 -m venv .venv && source .venv/bin/activate
     pip install -r requirements.txt
@@ -136,7 +137,6 @@ without calling the API.
 | `output/` | Portfolio register CSV and the comparison view |
 
 ## Results
-Replace each TODO with Pass or Fail after checking the evidence.
 
 | # | Success criterion | Result | Evidence |
 |---|---|---|---|
@@ -150,5 +150,5 @@ Replace each TODO with Pass or Fail after checking the evidence.
 | 8 | All failure cases are tested | PASS | `tests/test_failure_cases.py`, `evidence/day4_*.txt` |
 | 9 | All effort and domain values are accepted | PASS | `tests/test_input_validation.py` |
 | 10 | No secrets in git, and the tests run without credentials | PASS | `evidence/secrets_check.txt`, `evidence/day4_pytest_output.txt` |
-| 11 | Cost per request under 0.01 USD | PASS | OpenAI usage page (write the number here) |
+| 11 | Cost per request under 0.01 USD | PASS | OpenAI usage page () |
 | 12 | Register has one row per request ID, final rank blank | PASS | `tests/test_registry.py` |

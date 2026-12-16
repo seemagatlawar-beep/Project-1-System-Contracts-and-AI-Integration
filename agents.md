@@ -50,6 +50,7 @@ explain the conflict. Never change the framework silently.
 - Run from Tally: python -u -m src.integration --tally
 - Check connections: python -m src.check_connections --tally | --linear | --linear-create-test --dry-run
 - Comparison view: python -m src.comparison_view --register output/portfolio_register.csv --out output/portfolio_view.html
+- Python 3.12 (3.11 also works). Pinned dependencies in requirements.txt.
 
 ### Run options
 - `--dry-run`: mock Linear. Nothing is created and nothing is saved.

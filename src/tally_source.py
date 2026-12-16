@@ -74,10 +74,17 @@ def _extract(response, is_number):
             except ValueError:
                 return formatted  # not a number: validation will reject it
         return None
+    # 1. Text label from Tally, if it gives one
     if isinstance(formatted, str) and formatted.strip():
         return formatted.strip()
+    # 2. Plain text answer
     if isinstance(answer, str) and answer.strip():
         return answer.strip()
+    # 3. Dropdown answers come as a list of texts
+    if isinstance(answer, list):
+        parts = [str(a).strip() for a in answer if isinstance(a, str) and a.strip()]
+        if parts:
+            return ", ".join(parts)
     return None
 
 
